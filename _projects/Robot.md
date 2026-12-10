@@ -5,19 +5,16 @@ image: /assets/images/robot_project.png
 permalink: /projects/robot/
 ---
 
-# Robot Project
-
-<img src="{{ '/assets/images/robot_project.png' | relative_url }}" alt="Robot project preview" width="350" style="display:block; margin: 0 auto;">
-
-This project focused on designing and testing an autonomous robot system for a specific engineering task.
-
-<div style="width: min(100%, 1100px); margin: 0 auto;">
-  <iframe
-    src="{{ '/assets/Robot_Project_Report.pdf' | relative_url }}"
-    style="display:block; width:125%; height:1000px; border:none; margin:0 auto;"
-  ></iframe>
+<div style="position: relative; left: 50%; transform: translateX(-50%); width: calc(100vw - 32px); max-width: 1600px;">
+  <object
+    data="{{ '/assets/Robot_Project_Report.pdf' | relative_url }}"
+    type="application/pdf"
+    style="display: block; width: 100%; height: 90vh; min-height: 850px; border: none;"
+  >
+    <iframe
+      src="{{ '/assets/Robot_Project_Report.pdf' | relative_url }}"
+      title="Robot Project PDF"
+      style="display: block; width: 100%; height: 90vh; min-height: 850px; border: none;"
+    ></iframe>
+  </object>
 </div>
-
-<p style="text-align:center;">
-  <a href="{{ '/assets/Robot_Project_Report.pdf' | relative_url }}" target="_blank">Open PDF in a new tab</a>
-</p>
