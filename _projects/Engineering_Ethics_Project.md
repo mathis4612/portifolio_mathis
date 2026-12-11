@@ -1,6 +1,7 @@
 ---
 layout: default
 title: When Compliance Is Not Enough
+image: /assets/images/Crash_plane.avif
 permalink: /projects/when-compliance-is-not-enough/
 ---
 
